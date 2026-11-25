@@ -1,0 +1,167 @@
+{
+  "theta_ref": [
+    0.75,
+    1.6,
+    1.0,
+    0.08
+  ],
+  "lower": [
+    0.65,
+    1.4,
+    0.7,
+    0.04
+  ],
+  "upper": [
+    0.85,
+    1.8,
+    1.3,
+    0.12
+  ],
+  "scaling": [
+    0.09999999999999998,
+    0.20000000000000007,
+    0.30000000000000004,
+    0.039999999999999994
+  ],
+  "modes": [
+    1,
+    6,
+    12
+  ],
+  "designs": [
+    {
+      "regime": "strong",
+      "rank": 4,
+      "sigma1": 0.3717179069871219,
+      "sigma2": 0.07705567384581122,
+      "sigma3": 0.03800313104436212,
+      "sigma4": 0.00023887008600886764,
+      "condition_number": 1556.1509320732716,
+      "n_observations": 12
+    },
+    {
+      "regime": "weak",
+      "rank": 4,
+      "sigma1": 0.39465817039887463,
+      "sigma2": 0.07254961674003685,
+      "sigma3": 0.04347893549513982,
+      "sigma4": 2.1341088048013834e-05,
+      "condition_number": 18492.879534115626,
+      "n_observations": 12
+    },
+    {
+      "regime": "rank_deficient",
+      "rank": 2,
+      "sigma1": 0.4437069089827299,
+      "sigma2": 0.05045387712449692,
+      "sigma3": 3.180368411978228e-11,
+      "sigma4": 2.4104026685517222e-11,
+      "condition_number": 18407999409.050144,
+      "n_observations": 12
+    }
+  ],
+  "robust_validation": {
+    "n_parameter_points": 100,
+    "strong": {
+      "q01": 4.6270378260510624e-05,
+      "q05": 6.266681937512584e-05,
+      "q10": 9.271139924872498e-05,
+      "q50": 0.00023813854172045033,
+      "q90": 0.0005979574515943319,
+      "min": 4.605184567229591e-05,
+      "max": 0.0008166258258274926,
+      "min_rank": 4,
+      "max_rank": 4
+    },
+    "weak": {
+      "q01": 6.398754403867268e-06,
+      "q05": 7.278178287518496e-06,
+      "q10": 7.832245474248407e-06,
+      "q50": 2.1937786635364537e-05,
+      "q90": 5.2022216003563144e-05,
+      "min": 5.669054764426502e-06,
+      "max": 8.66284406692643e-05,
+      "min_rank": 4,
+      "max_rank": 4
+    }
+  },
+  "ai": {
+    "train_cases": 600,
+    "test_cases": 300,
+    "seeds": 10,
+    "noise_levels": [
+      0.005,
+      0.01
+    ],
+    "model": "MLPRegressor hidden=(64,64), tanh, Adam",
+    "exact_forward_generation": true,
+    "parameter_metric": "||D_s^{-1}(theta_hat-theta)||_2"
+  },
+  "ai_group_means": {
+    "0.005": {
+      "rank_deficient": {
+        "median_error": 0.770732,
+        "mean_error": 0.770648,
+        "p90": 1.19768
+      },
+      "strong": {
+        "median_error": 0.490628,
+        "mean_error": 0.513625,
+        "p90": 0.916281
+      },
+      "weak": {
+        "median_error": 0.491256,
+        "mean_error": 0.521392,
+        "p90": 0.927254
+      }
+    },
+    "0.01": {
+      "rank_deficient": {
+        "median_error": 0.779538,
+        "mean_error": 0.779826,
+        "p90": 1.200551
+      },
+      "strong": {
+        "median_error": 0.503311,
+        "mean_error": 0.531433,
+        "p90": 0.923865
+      },
+      "weak": {
+        "median_error": 0.499696,
+        "mean_error": 0.536404,
+        "p90": 0.932647
+      }
+    }
+  },
+  "single_seed_exact_fit_0.005": {
+    "strong": {
+      "median_param": 0.5053020616960762,
+      "mean_param": 0.5171873775848174,
+      "p90_param": 0.9061048102851949,
+      "median_fit": 0.010909601229146026,
+      "mean_fit": 0.012601060873625804,
+      "n_iter": 131
+    },
+    "weak": {
+      "median_param": 0.500281362307812,
+      "mean_param": 0.5229690374390352,
+      "p90_param": 0.9199336774501352,
+      "median_fit": 0.013294223329396771,
+      "mean_fit": 0.015429231850015022,
+      "n_iter": 131
+    },
+    "rank_deficient": {
+      "median_param": 0.7719751318533101,
+      "mean_param": 0.7647601858162384,
+      "p90_param": 1.2002106703782602,
+      "median_fit": 0.0043885172928384035,
+      "mean_fit": 0.005164479612868203,
+      "n_iter": 181
+    }
+  },
+  "notes": [
+    "Earlier pilot numerical tables based on the flawed L1 history recurrence are superseded.",
+    "The final AI data generation uses the validated exact modal evaluator.",
+    "Strong-vs-weak AI ordering is not claimed."
+  ]
+}

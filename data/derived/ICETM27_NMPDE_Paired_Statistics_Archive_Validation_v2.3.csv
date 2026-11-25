@@ -1,0 +1,7 @@
+noise,contrast,mean_delta_match,ci_low_match,ci_high_match,wilcoxon_match,holm_match
+0.5%,Strong - Weak,True,True,True,True,True
+0.5%,Strong - Rank deficient,True,True,True,True,True
+0.5%,Weak - Rank deficient,True,True,True,True,True
+1.0%,Strong - Weak,True,True,True,True,True
+1.0%,Strong - Rank deficient,True,True,True,True,True
+1.0%,Weak - Rank deficient,True,True,True,True,True

@@ -1,0 +1,4 @@
+regime,numerical_rank,sigma1,sigma2,sigma3,sigma4,effective_condition_number,observations,relative_rank_threshold
+Strong,4,0.3717,0.07706,0.03800,2.389e-4,1556,12,1e-8
+Weak,4,0.3947,0.07255,0.04348,2.134e-5,1.849e4,12,1e-8
+Rank deficient,2,0.4437,0.05045,3.18e-11,2.41e-11,Infinity,12,1e-8

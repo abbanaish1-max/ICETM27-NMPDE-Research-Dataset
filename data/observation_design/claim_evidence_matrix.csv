@@ -1,0 +1,13 @@
+ID,Claim,Status
+C1,"Three distinct spectral modes provide a constructive continuous-time identification route for (alpha,beta,kappa,rho) under the stated assumptions.",PROVED
+C2,"With one observed spectral mode, beta, kappa and rho enter only through kappa*lambda_m^(beta/2)+rho and are structurally confounded.",PROVED
+C3,"For finite-dimensional observations, rank(S_D(theta*))=4 is a sufficient regular local-identifiability condition.",PROVED
+C4,The local distinguishability bound uses sigma_min of the scaled sensitivity and a local Lipschitz bound on the Jacobian.,PROVED
+C5,"For Gaussian observation noise, Fisher information is S_D^T Sigma^-1 S_D.",ESTABLISHED
+C6,The selected strong and weak designs are rank 4 at the nominal point; the one-mode design is rank 2.,COMPUTED
+C7,Both full-rank designs outperform the rank-deficient design in neural parameter-recovery error across the 10-seed experiment at both tested noise levels.,COMPUTED/EMPIRICAL
+C8,The strong design is consistently superior to the weak design for the neural learner.,REJECTED; not supported consistently
+C9,Low predictive/observation error guarantees unique parameter recovery.,REJECTED
+C10,The work introduces identifiability-aware AI as a general new concept.,REJECTED
+C11,All study data are synthetic and do not constitute physical/clinical validation.,LIMITATION
+C12,The previous PRISMA flow counts can be presented as audited evidence.,REJECTED; source screening records are unavailable
