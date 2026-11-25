@@ -73,7 +73,3 @@ Please cite the specific Zenodo version associated with the manuscript, using th
 The research data, derived tables, figures, documentation, and supplementary materials are licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. See the repository-root `LICENSE` file and https://creativecommons.org/licenses/by/4.0/.
 
 The original source code in `code/` is licensed separately under the **MIT License**. See `code/LICENSE`. These are intentionally separate licences for different components of the deposit. When creating the Zenodo record, select both licences if the mixed-licence selector is available, and check that the record describes the dataset/documentation as CC BY 4.0 and the code as MIT.
-
-## Reuse and licence
-
-The applicable reuse licence must be shown on the final Zenodo record and should be consistent with the rights held by the authors and any third-party terms. Zenodo currently defaults new records to **Creative Commons Attribution 4.0 International (CC BY 4.0)**; the author team should confirm or change that selection before publishing the record. A repository-level `LICENSE` file should be added to match the approved rights arrangement before the GitHub repository is made public.
