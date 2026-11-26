@@ -1,0 +1,57 @@
+
+{
+  "title": "Supporting Research Data and Verification Code for: Spectral Identifiability and Information Geometry for Space-Time Fractional Diffusion-Reaction Inverse Problems: A Controlled Learning-Based Recovery Study",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "This deposit contains the retained numerical supporting data and verification code associated with the manuscript. It includes observation-design schedules, seed-level recovery metrics, derived statistical summaries, paired-seed comparisons, figures, supplementary schedule information, and scripts for verification and partial reproduction. The archive supports independent inspection and recalculation of the retained numerical evidence. It is not a complete reconstruction of the historical neural-network training runs: the original end-to-end MLP training program, exact training arrays, original noise arrays, complete design-search records, and historical robustness sample were not recovered. Optimizer seeds 0–9 are not independent physical experiments or a patient cohort.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "spectral identifiability",
+    "fractional diffusion-reaction",
+    "inverse problems",
+    "information geometry",
+    "observation design",
+    "sensitivity analysis",
+    "numerical verification",
+    "reproducibility"
+  ],
+  "creators": [
+    {
+      "name": "Muhammad, Abubakar Sulaiman",
+      "orcid": "0009-0001-2186-6749",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    },
+    {
+      "name": "Mehta, Pramod",
+      "orcid": "0009-0000-1272-8662",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    },
+    {
+      "name": "Halilu, Najib Bello",
+      "orcid": "0009-0006-9908-2457",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    },
+    {
+      "name": "Isah, Kabiru",
+      "orcid": "0009-0001-9436-5179",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    },
+    {
+      "name": "Garba, Adamu Musa",
+      "orcid": "0009-0004-7466-0906",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    },
+    {
+      "name": "Muhammad, Firdausi Umar",
+      "orcid": "0009-0005-9856-8730",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    },
+    {
+      "name": "Zakari, Muhammad Sabi’u",
+      "orcid": "0009-0008-1722-5894",
+      "affiliation": "Department of Mathematics, Faculty of Science and Technology, Mewar University, Gangrar, Chittorgarh, Rajasthan, India"
+    }
+  ]
+}
